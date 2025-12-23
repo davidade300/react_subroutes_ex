@@ -2,9 +2,9 @@
 
 :root {
   --color-bg-primary: #2D28FF;
-  --color-bg-tertiary: #dadada;
+  --color-bg-secondary: #c7c7c7;
 
-  --color-font-primary: #6f6f6f;
+  --color-font-primary: #000;
   --color-font-secondary: #fff;
 }
 
@@ -20,9 +20,7 @@ a, a:hover{
   color: unset;
 }
 
-body{
-  background-color: var(--color-bg-tertiary);
-}
+
 
 .container {
     width: 100%;

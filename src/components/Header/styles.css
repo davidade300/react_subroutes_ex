@@ -13,8 +13,7 @@ header {
 .navbar{
   justify-content: space-between;
   align-items: center;
-  display: flex;
-  width: 209px;
+  display: inline-flex;
 }
 
 .active {

@@ -1,0 +1,31 @@
+
+.navbar {
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.products-nav {
+    background-color: var(--color-bg-secondary);
+    height: 60px;
+    display: flex;
+
+}
+
+.active {
+    font-weight: bold;
+}
+
+.pending {
+    font-weight: unset;
+}
+
+
+.menu-active {
+    font-weight: 700;
+}
+
+.menu-item {
+    margin-left: 20px;
+}
+

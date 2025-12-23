@@ -1,5 +1,5 @@
 .card {
-  background-color: var(--color-bg-primary);
+  /* background-color: var(--color-bg-primary); */
   color: var(--color-font-primary);
   border-radius: 6px;
   padding: 20px;
